@@ -1,5 +1,6 @@
 {
   "name": "Dafy Whale",
+  "spaceTint": false,
   "seeds": {
     "light": {
       "bgTop": "#f3f9fe",
